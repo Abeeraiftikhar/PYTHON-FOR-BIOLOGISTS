@@ -1,0 +1,46 @@
+# 🧬 BioCodon: Genomic Sequence Translator
+
+A lightweight, production-grade Python tool built to simulate the core mechanism of Molecular Biology's **Central Dogma (𝐃𝐍𝐀 - 𝐑𝐍𝐀 - 𝐏𝐫𝐨𝐭𝐞𝐢𝐧)**. This pipeline translates raw genomic DNA coding sequences into full amino acid chains using key-value dictionary mapping and robust codon lookup logic.
+
+---
+
+## 📌 Project Overview
+
+**BioCodon** demonstrates the application of Python dictionaries to parse genomic triplet sequences, map genetic codes efficiently, and account for translation boundary logic (Start and Stop codons).
+
+While initial prototyping was tested on synthetic sequences, the production pipeline processes real-world genomic data—specifically the coding sequence (CDS) of the **Human Preproinsulin (`INS`)** gene.
+
+---
+
+## 🧬 Biological Context: Human Preproinsulin (`INS`)
+
+* **Gene Symbol:** `INS`
+* **NCBI Reference:** `NM_000207.3`[cite: 1]
+* **Sequence Length:** 333 base pairs (110 codons)[cite: 1]
+* **Primary Function:** Preproinsulin is the primary precursor molecule to **insulin**[cite: 1], the essential peptide hormone produced by pancreatic beta cells to regulate blood glucose homeostasis[cite: 1].
+
+### Functional Domains in the Translated Output:
+* **Signal Peptide (AAs 1–24):** Directs the nascent polypeptide chain into the endoplasmic reticulum during protein synthesis[cite: 1].
+* **B-Chain (AAs 25–54):** Primary functional domain of mature insulin[cite: 1].
+* **C-Peptide (AAs 55–89):** Connecting peptide cleaved during post-translational processing[cite: 1].
+* **A-Chain (AAs 90–110):** Secondary functional domain linked to the B-chain via disulfide bonds[cite: 1].
+
+---
+
+## 💻 Technical Features
+
+* **Dictionary Codon Mapping:** Maps all 64 standard genetic codons to their corresponding single-letter amino acid representations and stop signs (`*`)[cite: 1].
+* **Safe Error Handling:** Uses Python's `.get()` dictionary method to gracefully handle non-standard or degenerate base inputs by defaulting to `'X'`[cite: 1].
+* **Translation Boundary Logic:** Detects the terminal stop codon (`TAG` / `*`)[cite: 1] to immediately append the termination marker and safely exit the translation loop[cite: 1].
+
+---
+
+## 🚀 Execution & Results
+
+### Input Sequence (Human `INS` CDS - 333 bp):
+```text
+ATGGCCCTGTGGATGCGCCTCCTGCCCCTGCTGGCGCTGCTGGCCCTCTGGGGACCTGACCCAGCC
+GCAGCCTTTGTGAACCAACACCTGTGCGGCTCACACCTGGTGGAAGCTCTCTACCTAGTGTGCGGGG
+AACGAGGCTTCTTCTACACACCCAAGACCCGCCGGGAGGCAGAGGACCTGCAGGTGGGGCAGGTGGA
+GCTGGGCGGGGGCCCTGGTGCAGGCAGCCTGCAGCCCTTGGCCCTGGAGGGGTCCCTGCAGAAGCGT
+GGCATTGTGGAACAATGCTGTACCAGCATCTGCTCCCTCTACCAGCTGGAGAACTACTGCAACTAG
