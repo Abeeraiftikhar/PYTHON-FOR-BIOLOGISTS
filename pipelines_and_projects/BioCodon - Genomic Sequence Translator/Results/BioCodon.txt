@@ -1,0 +1,30 @@
+
+
+==============================================================================
+PROJECT 2: BioCodon: Genomic Sequence Translator
+Topic: Storing Key-Value Pairs for Genetic Code Translation
+Course: Python for Biologists (Day 6)
+==============================================================================
+
+1. PROJECT OVERVIEW & BRIEF BIOLOGICAL CONTEXT
+------------------------------------------------------------------------------
+Project Name: BioCodon - Genomic Sequence Translator
+Target Gene : Human Preproinsulin (INS)
+NCBI Accession: NM_000207.3
+
+Brief Description of the Gene:
+------------------------------
+Human Preproinsulin (INS gene) is one of the most critical and studied proteins
+in biology and medicine. It is the precursor molecule to insulin—a peptide hormone 
+secreted by pancreatic beta cells that regulates glucose homeostasis in the bloodstream.
+
+Biological Architecture of Preproinsulin (110 Amino Acids):
+- Signal Peptide (AAs 1–24)   : Directs the nascent polypeptide into the endoplasmic reticulum.
+- B-Chain (AAs 25–54)         : Forms the primary structural component of active insulin.
+- C-Peptide (AAs 57–87)       : Connecting peptide cleaved during post-translational maturation.
+- A-Chain (AAs 90–110)        : Forms the second functional peptide chain of active insulin.
+
+By running this translator on the real Human INS coding sequence (CDS), we simulate 
+the core mechanism of Molecular Biology's Central Dogma (DNA -> RNA -> Protein) 
+using Python dictionaries and dictionary lookup methods (`.get()`).
+
