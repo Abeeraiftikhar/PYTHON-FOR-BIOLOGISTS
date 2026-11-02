@@ -1,1 +1,62 @@
+# 🧬 30-Day Python for Biologists
+
+A complete, dependency-free, production-ready **30-Day Python for Biologists** open-source curriculum developed by **BioCode Innovators**. 
+
+Designed to transition researchers, students, and life science professionals from basic script users to active bioinformatics tool builders by engineering custom computational pipelines entirely from scratch.
+
+---
+
+## 🚀 Curriculum Roadmap (Days 1–30)
+
+### Phase 1: Environment & String Fundamentals (Days 1–3)
+* **Day 1:** VS Code Environment Setup & Basic String Metrics (`len`, `upper`, `count`)
+* **Day 2:** Nucleotide Character Validation & IUPAC Degenerate Code Checking
+* **Day 3:** Mathematical GC Content Calculator & Division Error Handling (`ZeroDivisionError`)
+
+### Phase 2: File Parsing Architecture (Days 4–7)
+* **Day 4:** Single FASTA File Parser From Scratch (`open()`, header/sequence separation)
+* **Day 5:** Multi-Line Sequence Sanitization & Whitespace Joining (`"".join()`, carriage returns)
+* **Day 6:** Multi-FASTA Parsing Architecture (State-tracking loops into structured tuples)
+* **Day 7:** Batch Metrics Iteration Across Multi-Record Datasets
+
+### Phase 3: File Systems, Automation & Reporting (Days 8–10)
+* **Day 8:** Cross-Platform Path Management (`pathlib` directory fallbacks)
+* **Day 9:** Stream-Based Log & Analysis Report Generation (`.txt` buffer writing)
+* **Day 10:** IDE Automation & Terminal-Triggered Execution (`os.system('code ...')`)
+
+### Phase 4: Filtering, Exporting & Transformations (Days 11–13)
+* **Day 11:** Stability Screening & AT/GC Threshold Conditional Filtering
+* **Day 12:** Automated Multi-FASTA Exporter with Strict **60-Character Line Wrapping**
+* **Day 13:** Strand Reversal & Reverse Complementation (`str.maketrans()` and slicing)
+
+### Phase 5: Proteomics & Gene Finding (Days 14–17)
+* **Day 14:** DNA Transcription & Standard Genetic Code Codon Translation
+* **Day 15:** Six-Frame Translation ($+1, +2, +3, -1, -2, -3$ Reading Frames)
+* **Day 16:** Open Reading Frame (ORF) Extraction & 1-Based Coordinate Mapping
+* **Day 17:** Restriction Enzyme Digestion & Cleavage Site Mapping
+
+### Phase 6: Comparative & Advanced Analytics (Days 18–22)
+* **Day 18:** Pairwise Sequence Comparison & Text Dot Plot Matrix Generator
+* **Day 19:** Global Sequence Alignment Scoring (Needleman-Wunsch Logic)
+* **Day 20:** Pairwise Local Sequence Alignment (Smith-Waterman Logic)
+* **Day 21:** Sequence Identity and Similarity Percentage Calculator
+* **Day 22:** Codon Bias and Frequency Distribution Analyzer
+
+### Phase 7: Production Pipelines & Tool Building (Days 23–30)
+* **Day 23:** Molecular Weight and Melting Temperature ($T_m$) Estimator
+* **Day 24:** Single Nucleotide Polymorphism (SNP) Detector and Annotator
+* **Day 25:** Sliding Window GC Content Profiler and Anomaly Finder
+* **Day 26:** Custom Sequence Clustering by Length and Composition
+* **Day 27:** Automated Batch Summary Report Generator (CSV/TXT Output Dashboards)
+* **Day 28:** Command-Line Interface (CLI) Argument Integration (`argparse`)
+* **Day 29:** Modular Script Structuring & Testing Frameworks
+* **Day 30:** End-to-End Genomic Pipeline Orchestrator & GitHub Release Wrapper
+
+---
+
+## 💡 Why Build From Scratch?
+* **Zero Bloat:** No heavy, complex external dependencies—pure Python logic only.
+* **Reproducible & Modular:** Every script is standalone, heavily documented, and built for instant execution in any research environment.
+* **Integrated Projects:** Practical bioinformatics workflows and mini-projects are embedded directly across the modules.
+
 
